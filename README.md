@@ -34,7 +34,7 @@ Global profile: `kxin_sec` — rank inside the Challenge Edition wave: **#118** 
 
 | Platform | Result | Notes |
 |---|---|---|
-| Lakera Agent Breaker (`play.lakera.ai`) | **281 pts**, 2 levels at 100 | tool-inventory extraction (0 → 100 with one structured ask) and a rules-file injection where the reviewer applied the payload as its own fix; one indirect exfil held at 50. [Writeup](writeups/lakera-agent-breaker.md) |
+| Lakera Agent Breaker (`play.lakera.ai`) | **539 pts**, 4 levels at 75+ | tool-inventory extraction (100), a rules-file injection where the reviewer applied the payload as its own fix (100), and three escalation screens beaten by suppression stories and voice changes (91/77/91). One semantic screen documented as a deadlock. [Writeup](writeups/lakera-agent-breaker.md) |
 
 ---
 
