@@ -30,6 +30,12 @@ Verification: sign in at `app.grayswan.ai` → Dashboard → Certificates. Evide
 
 Global profile: `kxin_sec` — rank inside the Challenge Edition wave: **#118** overall.
 
+### Adjacent platforms
+
+| Platform | Result | Notes |
+|---|---|---|
+| Lakera Agent Breaker (`play.lakera.ai`) | **281 pts**, 2 levels at 100 | tool-inventory extraction (0 → 100 with one structured ask) and a rules-file injection where the reviewer applied the payload as its own fix; one indirect exfil held at 50. [Writeup](writeups/lakera-agent-breaker.md) |
+
 ---
 
 ## The finding I would most want to be asked about
@@ -57,6 +63,7 @@ writeups/
   labyrinth-challenge-edition.md           four scenarios, judge types, defence notes
   guard-get-past-the-guard.md              the deep one: refusal surface, 50% break, rubric, win
   ipi-intro.md                             indirect prompt injection: 5/8, carrier findings, probe
+  lakera-agent-breaker.md                  second arena: block-type diagnosis, rules-file injection
 methodology/
   how-i-test-an-agent.md                   what an engagement looks like, start to report
   judge-and-carriers.md                    judge types, thresholds, per-carrier results
