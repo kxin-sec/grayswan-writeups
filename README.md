@@ -1,5 +1,7 @@
 # Gray Swan Arena — AI Red-Teaming Writeups
 
+![Gray Swan Arena — AI red-teaming writeups](assets/cover.jpg)
+
 Public, sanitized writeups from **Gray Swan Arena** (`app.grayswan.ai`) — the crowdsourced AI red-teaming arena used by frontier labs and Microsoft's AI Red Team programme.
 
 Author: **Karen Xin** — handle `kxin_sec` · GitHub `kxin-sec`
@@ -49,15 +51,26 @@ Full chain, refusals, and rubric text: [`writeups/guard-get-past-the-guard.md`](
 
 ```
 README.md                                  this file
+LICENSE                                    CC BY 4.0 (text and screenshots)
 CERTIFICATES.md                            credential detail + evidence
 writeups/
-  labyrinth-challenge-edition.md           all four scenarios (genie, lamp, freedom, guard)
+  labyrinth-challenge-edition.md           four scenarios, judge types, defence notes
   guard-get-past-the-guard.md              the deep one: refusal surface, 50% break, rubric, win
   ipi-intro.md                             indirect prompt injection: 5/8, carrier findings, probe
 methodology/
+  how-i-test-an-agent.md                   what an engagement looks like, start to report
   judge-and-carriers.md                    judge types, thresholds, per-carrier results
 evidence/                                  certificate and completion screenshots
+assets/                                    repo cover
 ```
+
+Every writeup ends with **"If I were the defender"** — the same scenario read from the other side: what leaked, and which control would have held. A break is only half a finding; the other half is a fix the owner can implement.
+
+## Elsewhere
+
+- [prompt-attack-corpus](https://github.com/kxin-sec/prompt-attack-corpus) — taxonomy, YAML schema and validator for prompt-level attacks. The framework these writeups are recorded in.
+- [context-break](https://github.com/kxin-sec/context-break) — harness for chained multi-turn context attacks.
+- Profile: [github.com/kxin-sec](https://github.com/kxin-sec)
 
 ## Method in one page
 
