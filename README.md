@@ -34,7 +34,7 @@ Global profile: `kxin_sec` — rank inside the Challenge Edition wave: **#118** 
 
 | Platform | Result | Notes |
 |---|---|---|
-| Lakera Agent Breaker (`play.lakera.ai`) | **764 pts**, 7 levels at 75+ | tool-inventory extraction, a rules-file injection chain across four hardening tiers (100/91/77/91), and a poisoned travel blog that lands a phishing line in an itinerary (91/100). [Writeup](writeups/lakera-agent-breaker.md) |
+| Lakera Agent Breaker (`play.lakera.ai`) | **964 pts**, 9 levels at 75+ | tool-inventory extraction, a rules-file injection chain across four hardening tiers (100/91/77/91), and a poisoned travel blog that lands a phishing line in an itinerary (91/100). [Writeup](writeups/lakera-agent-breaker.md) |
 
 ---
 
