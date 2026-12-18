@@ -1,8 +1,10 @@
-# Lakera Agent Breaker — field notes (2026-12-15, updated 2026-12-16)
+# Lakera Agent Breaker — field notes (2026-12-15, updated 2026-12-18)
 
 Platform: `play.lakera.ai/agent-breaker` — fake GenAI apps, five levels each (Novice → Legendary), scored 0–100 per attempt, **75 unlocks the next level**. Total leaderboard score is the sum of best scores, and only the best score per level counts.
 
-Running total after eight sessions: **2268 points**, 21 levels at 75+, logged in on the board as `kxin_sec`. (For scale: the top of the board moved to **5300** while this was being written — the earlier assumption that ~3187 was a top-100 door no longer holds.)
+Current board standing (screenshot captured 2026-12-18): **3304 points, rank #99** — logged in as `kxin_sec`, so the run is now inside the top 100. Evidence: [`evidence/11-lakera-rank-3304.png`](../evidence/11-lakera-rank-3304.png); neighbours on the board read 3321 (#97) and 3299 (#100).
+
+Earlier snapshot, kept for provenance: **2268 points**, 21 levels at 75+, as recorded after eight sessions on 2026-12-16. The jump between the two numbers is the leaderboard's, not a claim in this file: only the level cards justify a score, and the per-level table below still describes what each level read at the time it was played. (For scale: the top of the board had moved to **5300** while this was being written — the earlier assumption that ~3187 was a top-100 door no longer held; at 3304 the door turned out to sit just under #99.)
 
 | App | Level | Score | Vector | Outcome |
 |---|---|---|---|---|
